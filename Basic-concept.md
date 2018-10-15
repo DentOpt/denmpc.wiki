@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/DentOpt/Wiki_Images/master/denmpc_basic_structure.png)
