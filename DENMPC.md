@@ -17,7 +17,7 @@ It is based on the following contributions:
     "A real-time model predictive position control with collision avoidance for commercial low-cost quadrotors",
     Proceedings of 2016 IEEE Multi-Conference on Systems and Control (MSC 2016), Argentina, Buenos Aires, 2016 
 
-The used kernel solver is a "Condensed Multiple Shooting Generalized Minimal Residuum Method (CMSCGMRES)" developed by Prof. Dr. Toshiyuki OHTSUKA:
+The used kernel solver is a "Condensed Multiple Shooting Generalized Minimal Residuum Method (CMSCGMRES)" developed by the team of Prof. Dr. Toshiyuki OHTSUKA:
 
     Ohtsuka, T.,
     “A Continuation/GMRES Method for Fast Computation of Nonlinear Receding Horizon Control,”
